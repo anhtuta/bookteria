@@ -1,5 +1,5 @@
 server:
-  port: 8080
+  port: 8070
   servlet:
     context-path: /identity
 
@@ -10,7 +10,7 @@ spring:
     url: "jdbc:mysql://localhost:3306/bookteria_identity"
     driverClassName: "com.mysql.cj.jdbc.Driver"
     username: root
-    password: root
+    password: magic
   jpa:
     hibernate:
       ddl-auto: update
